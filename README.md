@@ -18,3 +18,10 @@
 - 🎨 **Design tools** · Adobe Illustrator, Adobe Photoshop
 
 [Browse my GitHub repositories](https://github.com/lvo123?tab=repositories)
+
+## Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lvo123/lvo123/contribution-graph/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/lvo123/lvo123/contribution-graph/github-snake.svg" alt="Animated snake moving across my GitHub contribution calendar">
+</picture>
