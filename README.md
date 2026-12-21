@@ -4,13 +4,17 @@
 
 **Frontend Developer · Web Applications & Data Projects**
 
-I’m a frontend developer from Vietnam. I build responsive websites and applications with a focus on usability and performance. My experience also includes managing and analyzing data to support decisions.
+## About Me
+
+- 🌏 **From Vietnam**
+- 💻 **Frontend development** · I build responsive websites and applications with a focus on usability and performance.
+- 📊 **Data projects** · I manage and analyze data to support decisions.
 
 ## Technologies
 
-- **Web and application development:** AngularJS, Django, .NET
-- **Programming and data:** Python, Java, C, Swift, MySQL, MATLAB
-- **Cloud and development tools:** AWS, Google Cloud, Docker, Jenkins, Git
-- **Design tools:** Adobe Illustrator, Adobe Photoshop
+- 🌐 **Web and application development** · AngularJS, Django, .NET
+- 🗄️ **Programming and data** · Python, Java, C, Swift, MySQL, MATLAB
+- ☁️ **Cloud and development tools** · AWS, Google Cloud, Docker, Jenkins, Git
+- 🎨 **Design tools** · Adobe Illustrator, Adobe Photoshop
 
 [Browse my GitHub repositories](https://github.com/lvo123?tab=repositories)
